@@ -1,8 +1,11 @@
+server:
+  port: ${PORT:5432}
+
 spring:
   datasource:
-    url: jdbc:postgresql://localhost:5432/onedeoleelaFacadeSystemPvtLtd
-    username: postgres
-    password: 1535
+    url: ${postgresql://project_db_1wqo_user:sq4uuMBRydjMbdlmXRD9J0AHeuXKdFUg@dpg-d6gtgqpdrdic738l7h00-a/project_db_1wqo}
+    username: ${project_db_1wqo_user}
+    password: ${sq4uuMBRydjMbdlmXRD9J0AHeuXKdFUg}
     driver-class-name: org.postgresql.Driver
 
   jpa:
