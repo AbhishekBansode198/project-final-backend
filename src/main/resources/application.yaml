@@ -3,9 +3,9 @@ server:
 
 spring:
   datasource:
-    url: ${postgresql://project_db_1wqo_user:sq4uuMBRydjMbdlmXRD9J0AHeuXKdFUg@dpg-d6gtgqpdrdic738l7h00-a/project_db_1wqo}
+    url: ${SPRING_DATASOURCE_URL}
     username: ${project_db_1wqo_user}
-    password: ${sq4uuMBRydjMbdlmXRD9J0AHeuXKdFUg}
+    password: ${SPRING_DATASOURCE_USERNAME}
     driver-class-name: org.postgresql.Driver
 
   jpa:
